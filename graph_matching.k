@@ -1,7 +1,7 @@
 namespace graph_matching;
 
 import std;
-import .internal.core;
+import .internal.graph_matching_core;
 
 struct MatchResult {
     ok:      bool = false,
@@ -22,7 +22,7 @@ fn match_pairs(adj: const bool[:], nl: i64, nr: i64) -> MatchResult {
     var matched: i64    = 0;
     for u in 0..nl {
         var seen: bool[4] = [false; 4];
-        if core::try_kuhn(adj, nl, nr, u, seen[..], match_r[..]) { matched += 1; }
+        if graph_matching_core::try_kuhn(adj, nl, nr, u, seen[..], match_r[..]) { matched += 1; }
     }
     return MatchResult { ok: true, rc: 0, matched: matched };
 }

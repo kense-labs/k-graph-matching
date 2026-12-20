@@ -1,4 +1,4 @@
-namespace core;
+namespace graph_matching_core;
 
 import std;
 

@@ -2,7 +2,7 @@
   "scope": "二部图最大匹配(Kuhn 增广路)求解器，计算左右部顶点间的最大一对一匹配数并校验顶点集规模。",
   "domain": "2x2 二部图全部 16 种邻接矩阵及零尺寸校验共 20 组二部图匹配。",
   "mutant": [
-    "        if core::try_kuhn(adj, nl, nr, u, seen[..], match_r[..]) { matched += 1; }",
+    "        if graph_matching_core::try_kuhn(adj, nl, nr, u, seen[..], match_r[..]) { matched += 1; }",
     "        if u < nr && adj[u * 4 + u] { matched += 1; }"
   ]
 }
