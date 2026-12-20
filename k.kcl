@@ -1,6 +1,6 @@
 package {
     name = "graph_matching"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K0770 K 二部图匹配 (数据与存储 / 图与路径)"
