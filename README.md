@@ -1,6 +1,6 @@
 # k-graph-matching
 
-K0770 · 二部图匹配 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0770 · 二部图匹配 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 二部图最大匹配(Kuhn 增广路)求解器，计算左右部顶点间的最大一对一匹配数并校验顶点集规模。
 
@@ -11,7 +11,7 @@ K0770 · 二部图匹配 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import graph_matching;`：
 
 ```sh
-k add kense-labs/k-graph-matching --version "^0.1.0"
+k add kense-labs/k-graph-matching --version "^0.1.1"
 k lock
 k audit
 ```

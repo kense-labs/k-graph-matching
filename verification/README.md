@@ -1,10 +1,10 @@
 # 有限域契约验证
 
-- 实现提交 `b5a914374e7629b767d0d2ac225a9b17243c97e8`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `790527123313122b3aba540fefcbcc6e6baf7e94`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为二部图最大匹配(Kuhn 增广路)求解器，计算左右部顶点间的最大一对一匹配数并校验顶点集规模。
 - [独立判据及枚举](model.k) 生成 20 个观察值，期望为真的有 16 个，为假的有 4 个。
 - 输入边界为2x2 二部图全部 16 种邻接矩阵及零尺寸校验共 20 组二部图匹配。
-- 契约文件 SHA-256 为 `0965a1e72f013c287e8e48fe5eeec5bc967a0590d2a7b5f9ceae4ee4dc1d79bc`。
+- 契约文件 SHA-256 为 `beea6dc65a23c0ecd830c2dcd98ca569ce544f1f58ee7405a881124718f53b41`。
 
 ## 结果
 
@@ -21,7 +21,7 @@ TLC 穷举前 N−1 和全部 N 个观察值。每个编号由 K 测试程序的
 
 ## 反例
 
-在临时副本把 `        if core::try_kuhn(adj, nl, nr, u, seen[..], match_r[..]) { matched += 1; }` 改为 `        if u < nr && adj[u * 4 + u] { matched += 1; }` 后，第 2 号观察值出现反例。预期 1，实际 1，后置条件 0。模型中反转 Observed 判断也触发 ContractHolds 违规。原始源码未被更改。
+在临时副本把 `        if graph_matching_core::try_kuhn(adj, nl, nr, u, seen[..], match_r[..]) { matched += 1; }` 改为 `        if u < nr && adj[u * 4 + u] { matched += 1; }` 后，第 2 号观察值出现反例。预期 1，实际 1，后置条件 0。模型中反转 Observed 判断也触发 ContractHolds 违规。原始源码未被更改。
 
 ## 复核
 
